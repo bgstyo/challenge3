@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f0f2f5;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    background: #fff;
+}
+
+.header h1 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.banner {
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.banner img:hover {
+    transform: scale(1.02);
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.navbar li {
+    padding: 15px 30px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.navbar li:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+.navbar li::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: #ffd700;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar li:hover::after {
+    width: 70%;
+}
+
+/* CONTAINER FLEXBOX */
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    gap: 30px;
+}
+
+/* BIODATA */
+.biodata {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.biodata:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.biodata h3 {
+    color: #667eea;
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #667eea;
+    display: inline-block;
+}
+
+.biodata img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 20px 0;
+    border: 4px solid #667eea;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.biodata img:hover {
+    transform: scale(1.05);
+}
+
+.biodata p {
+    color: #555;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+.biodata p b {
+    color: #667eea;
+    font-size: 18px;
+}
+
+/* PENGALAMAN */
+.pengalaman {
+    flex: 2;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.pengalaman:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.pengalaman h3 {
+    color: #667eea;
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #667eea;
+    display: inline-block;
+}
+
+.pengalaman table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.pengalaman th, .pengalaman td {
+    border: 1px solid #e1e8ed;
+    padding: 12px;
+    text-align: left;
+}
+
+.pengalaman th {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pengalaman td {
+    color: #555;
+}
+
+.pengalaman tr:hover {
+    background: #f8f9ff;
+    transition: background 0.3s ease;
+}
+
+/* FOOTER */
+.footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: white;
+}
+
+.footer p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+    
+    .navbar ul {
+        justify-content: center;
+    }
+    
+    .navbar li {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+    
+    .banner img {
+        height: 250px;
+    }
+    
+    .header h1 {
+        font-size: 20px;
+    }
+    
+    .pengalaman table {
+        font-size: 14px;
+    }
+    
+    .pengalaman th, .pengalaman td {
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .banner img {
+        height: 180px;
+    }
+}
